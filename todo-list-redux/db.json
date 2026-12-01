@@ -1,0 +1,24 @@
+{
+  "todos": [
+    {
+      "id": 1,
+      "title": "Wake the heck up",
+      "done": false
+    },
+    {
+      "title": "a todo made from VS Code",
+      "id": 3,
+      "done": false
+    },
+    {
+      "title": "try again?",
+      "id": 5,
+      "done": false
+    },
+    {
+      "title": "a",
+      "done": true,
+      "id": 6
+    }
+  ]
+}
