@@ -1,0 +1,40 @@
+{
+  "shows": [
+    {
+      "title": "Avatar: The Last Airbender",
+      "episode": 66,
+      "totalEpisodes": 66,
+      "id": 1
+    },
+    {
+      "title": "Frieren Season 1",
+      "episode": 28,
+      "totalEpisodes": 28,
+      "id": 2
+    },
+    {
+      "title": "One Piece ",
+      "episode": 926,
+      "totalEpisodes": null,
+      "id": 3
+    },
+    {
+      "title": "Arcane Season 1",
+      "episode": 9,
+      "totalEpisodes": 9,
+      "id": 4
+    },
+    {
+      "title": "The Office Season 1",
+      "episode": 1,
+      "totalEpisodes": 6,
+      "id": 5
+    },
+    {
+      "title": "Gravity Falls Season 1",
+      "episode": 20,
+      "totalEpisodes": 20,
+      "id": 6
+    }
+  ]
+}
