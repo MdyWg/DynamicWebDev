@@ -1,5 +1,5 @@
 # Show Watchlist
-
+Slides: https://docs.google.com/presentation/d/1iReI3dLUZi7ReXMYzAj2La64yWAUqaOeUo-oqqItiEs/edit?usp=sharing
 ## What/Who it's for
 The app is a show watchlist tracker for people to keep track of their watch history. You can search for a show on TVmaze or add it manually, and mark shows as watching, completed or dropped.
 
